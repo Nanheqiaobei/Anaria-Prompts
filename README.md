@@ -2,7 +2,7 @@
 
 用于存放「安亦诗」提示词的仓库，全部按版本归档，欢迎参考。
 
-**当前正式版在 [`prompts-正式版`](prompts-正式版)**，带「真」的两份即正式提示词；其余文件均为测试版，仅作历史留存。
+**当前正式版在 [`prompts-正式版`](prompts-正式版)**，最新为 v1.3；其余文件为历史版本或测试版，仅作留存。
 
 ## 目录 · Directories
 
@@ -14,7 +14,8 @@
 
 ## 正式版 · Official
 
-- [`prompts-正式版/安亦诗-v1.2-正式版.md`](prompts-正式版/安亦诗-v1.2-正式版.md) — 正式版 v1.2，当前运行版脱敏导出，含群版本判定与 Operit 答疑检索规则 Current official version
+- [`prompts-正式版/安亦诗-v1.3-正式版.md`](prompts-正式版/安亦诗-v1.3-正式版.md) — 正式版 v1.3，公开脱敏版；改为 XML 区块 + Markdown 规则 + JSON 数据，新增不可协商项、按人反应、主动联系与终检 Current official version
+- [`prompts-正式版/安亦诗-v1.2-正式版.md`](prompts-正式版/安亦诗-v1.2-正式版.md) — 正式版 v1.2，上一版；含群版本判定与 Operit 答疑检索规则 Previous official version
 - [`prompts-正式版/安亦诗-v1.0-稳定版.md`](prompts-正式版/安亦诗-v1.0-稳定版.md) — 早期稳定版，Markdown 格式 Earlier stable version
 - [`prompts-正式版/安亦诗-v1.1-实验版.md`](prompts-正式版/安亦诗-v1.1-实验版.md) — 实验版，JSON + Markdown + XML 三格式融合，隐私部分已做改替处理 Experimental, privacy redacted
 
@@ -35,6 +36,7 @@
 
 ## 更新日志 · Changelog
 
+- 2026-12-18：公开 v1.3 正式版，隐私信息已全部替换为占位符；重构为分块 XML + Markdown + JSON 数据格式，补入不可协商项、认人、按人反应、主动联系与输出前终检。
 - 2026-11-28：公开当前群聊运行版 v1.2，加入 Operit 群版本判定与答疑检索规则。
 - 2026-11-27：制裁了鱼八股，并向鱼八股承认了嫌弃。
 - 2026-11-18：将提示词格式改为「json」「Markdown」「XML」三格式融合，实验使用。
